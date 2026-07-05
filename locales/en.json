@@ -1,0 +1,17 @@
+{
+  "app": {
+    "title": "Broker Demo Platform",
+    "description": "A high-contrast broker demo platform"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "markets": "Markets",
+    "portfolio": "Portfolio",
+    "trade": "Trade"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong.",
+    "retry": "Try again"
+  }
+}
