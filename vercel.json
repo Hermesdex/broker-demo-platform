@@ -1,11 +1,6 @@
 {
-  "installCommand": "npm install --legacy-peer-deps --no-audit --no-fund",
+  "installCommand": "npm install --legacy-peer-deps --ignore-scripts --no-audit --no-fund",
   "buildCommand": "npm run build",
   "framework": "nextjs",
-  "regions": ["iad1"],
-  "env": {
-    "NPM_CONFIG_LEGACY_PEER_DEPS": "true",
-    "NPM_CONFIG_AUDIT": "false",
-    "NPM_CONFIG_FUND": "false"
-  }
+  "regions": ["iad1"]
 }
